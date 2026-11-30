@@ -1,0 +1,25 @@
+{
+  "name": "Sudoku Cecilia Hernández",
+  "short_name": "Sudoku Cecilia",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#321343",
+  "theme_color": "#321343",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "scope": "./",
+  "orientation": "any",
+  "description": "Sudoku personalizado para Cecilia Hernández, con cinco niveles y retos diarios."
+}

@@ -1,0 +1,11 @@
+SUDOKU CECILIA HERNÁNDEZ — PWA 1.1
+
+1. Descomprime el ZIP. En GitHub, crea un repositorio nuevo llamado sudoku-cecilia.
+2. Para usar GitHub Pages gratis el repositorio debe ser público. Antes de publicar, confirma que Cecilia acepta que su nombre y dedicatoria sean visibles públicamente.
+3. En Add file > Upload files, arrastra el contenido de esta carpeta (incluida assets y .nojekyll), no la carpeta exterior. Commit changes.
+4. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save.
+5. Cuando Pages muestre la dirección del sitio, abre el enlace HTTPS en Chrome del teléfono.
+6. Desde Chrome, menú de tres puntos > Instalar aplicación / Añadir a pantalla de inicio. Si aparece el botón Instalar Sudoku, también puedes usarlo. Si está restringido, consulta a TI; puedes jugar en Chrome si está autorizado.
+7. En Inicio, verifica que diga Listo para jugar sin conexión. Prueba el juego en modo avión.
+
+No requiere APK ni Android Studio. Las partidas del APK o del HTML anterior no se transfieren automáticamente. No se recopilan datos desde el juego; el alojamiento puede tener registros técnicos. No se ha publicado automáticamente. Se verificó sintaxis, manifiesto, iconos, archivos de caché y motor. La prueba del service worker en navegador quedó bloqueada por restricciones del entorno de pruebas; verificar en el teléfono tras publicar.
